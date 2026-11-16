@@ -15,5 +15,7 @@
 **Help**
 - [[Troubleshooting]]
 - [[FAQ]]
+- [Discussions](https://github.com/noskillor/bambu-print-guard/discussions)
 - [Issues](https://github.com/noskillor/bambu-print-guard/issues)
+- [Security policy](https://github.com/noskillor/bambu-print-guard/security/policy)
 - [Releases](https://github.com/noskillor/bambu-print-guard/releases)
