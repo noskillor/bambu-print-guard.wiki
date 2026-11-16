@@ -1,5 +1,15 @@
 # Deutsch – Kurzanleitung
 
+> [!IMPORTANT]
+> **Gemacht für Bambu-Lab-Drucker im _LAN-only-Modus_ mit eingeschaltetem _Developer-Modus_.**
+> Home Assistant spricht lokal mit dem Drucker (ha-bambulab, lokales MQTT) – ohne Bambu-Cloud.
+> Der Developer-Modus ist nötig, damit Home Assistant **Pausieren / Fortsetzen** senden darf.
+> Für Alarme mit Bild unterwegs braucht Home Assistant Fernzugriff – getestet mit
+> **Home Assistant Cloud** (Nabu Casa).
+>
+> Am Drucker: *Einstellungen → Netzwerk/WLAN → LAN-only-Modus an → Developer-Modus an*,
+> Zugangscode notieren und ha-bambulab im lokalen Modus einrichten.
+
 **bambu-print-guard** erkennt während eines Drucks lokal und kostenlos Spaghetti, abgelöste Teile
 und Klumpen und schickt eine Push-Nachricht über die Home-Assistant-App – mit Foto, Schicht,
 **Z-Höhe** und **letzter guter Schicht** (dort in Bambu Studio / Orca schneiden, Rest drucken,

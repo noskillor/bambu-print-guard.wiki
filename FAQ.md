@@ -12,7 +12,14 @@ camera entity and a print status sensor. Reports welcome as an [issue](https://g
 In principle any printer with a camera and a status sensor in Home Assistant works.
 
 **Does it work in LAN-only mode?**
-Yes. For the *Pause* button the printer needs **Developer mode**, otherwise Home Assistant may not send commands.
+It is **made for it**: LAN-only mode with **Developer mode** enabled. Developer mode is needed for the
+*Pause* / *Resume* buttons, otherwise the printer ignores commands from Home Assistant.
+Cloud-connected printers are untested.
+
+**Do I get alerts when I'm not at home?**
+The push notification always arrives. The **image** in it and the **dashboard** opened by tapping are
+loaded from your Home Assistant, so you need remote access – tested with **Home Assistant Cloud**
+(Nabu Casa); other remote access (VPN, reverse proxy, Tailscale) works the same way.
 
 **Will it pause my print automatically?**
 No, by design. You get a notification and decide yourself with the *Pause* button.

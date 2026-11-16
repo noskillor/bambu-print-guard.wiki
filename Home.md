@@ -4,6 +4,13 @@
 
 *🇩🇪 Deutsche Kurzanleitung: [[Deutsch]]*
 
+> [!IMPORTANT]
+> **Made for Bambu Lab printers in _LAN-only mode_ with _Developer mode_ enabled.**
+> Home Assistant talks to the printer locally (ha-bambulab, local MQTT) – no Bambu cloud.
+> Developer mode is required so Home Assistant may send **Pause / Resume**.
+> For alerts with image on the go Home Assistant needs remote access – tested with
+> **Home Assistant Cloud** (Nabu Casa). → [[Printer mode and remote access|Home-Assistant-Setup#0-printer-mode-and-remote-access]]
+
 bambu-print-guard watches your printer camera while a print is running, recognises
 spaghetti, detached parts and blobs with the open-source [Obico](https://github.com/TheSpaghettiDetective/obico-server)
 detection model and sends an **actionable push notification** through the Home Assistant app –

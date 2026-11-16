@@ -4,6 +4,19 @@ Requirements: [ha-bambulab](https://github.com/greghesp/ha-bambulab) (works in L
 Developer mode – Developer mode is needed so Home Assistant may pause the printer) and the
 Home Assistant Companion App on your phone.
 
+## 0. Printer mode and remote access
+
+| Setting | Why |
+|---|---|
+| **LAN-only mode** on the printer | ha-bambulab reads status, layers and camera locally – no Bambu cloud |
+| **Developer mode** on the printer | lets Home Assistant send commands – needed for *Pause* / *Resume* |
+| **Remote access** to Home Assistant, e.g. **Home Assistant Cloud** (tested) | the push always arrives, but the alert image and the dashboard opened by tapping are loaded from your Home Assistant – without remote access only at home |
+
+On the printer: *Settings → Network / WLAN → LAN Only Mode on → Developer Mode on* (names vary by
+model/firmware). Note the access code and add the printer to ha-bambulab in local / LAN mode.
+In LAN-only mode Bambu Handy and the Bambu cloud are not available – print from Bambu Studio /
+Orca Slicer over LAN.
+
 ## 1. User and token
 
 The guard only reads states and the camera and talks to Home Assistant via webhooks – it does
