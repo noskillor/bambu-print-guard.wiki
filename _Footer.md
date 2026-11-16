@@ -1,0 +1,1 @@
+[bambu-print-guard](https://github.com/noskillor/bambu-print-guard) · MIT · not affiliated with Bambu Lab or Obico · detection model: [Obico](https://github.com/TheSpaghettiDetective/obico-server) (AGPL-3.0)
