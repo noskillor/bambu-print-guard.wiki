@@ -52,7 +52,7 @@ Home Assistant ──camera snapshot──► guard ──image──► Obico M
 3. The score is smoothed and an alert needs **several suspicious frames in a row** – single reflections don't count.
 4. On an alert the guard calls a Home Assistant webhook; a blueprint downloads the image and sends the notification.
 
-~0.35 s per image on an Intel i5-9500 (2 cores), ~360 MB RAM for the model.
+~0.35 s per image on an older Intel Core i5 desktop CPU (2 cores assigned), ~360 MB RAM for the model.
 
 ## Start here
 

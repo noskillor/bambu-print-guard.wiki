@@ -1,7 +1,7 @@
 # FAQ
 
 **Does it need a GPU or a cloud service?**
-No. The model runs on the CPU (~0.35 s per image on a 2-core i5-9500). Nothing leaves your network.
+No. The model runs on the CPU (~0.35 s per image on 2 cores of an older Intel Core i5). Nothing leaves your network.
 
 **Does it cost anything?**
 No – everything is open source and local.
